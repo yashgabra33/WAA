@@ -1,0 +1,32 @@
+{
+  "required_columns": [
+    "Emplid",
+    "Employee Name",
+    "Grade",
+    "Task Type",
+    "Project Type",
+    "% Allocation",
+    "Country",
+    "RM"
+  ],
+
+  "metric_definitions": {
+    "HC": "Distinct count of Emplid",
+
+    "Billable_HC": {
+      "Task Type": "BE",
+      "Exclude Grade": ["3PS"],
+      "Calculation": "Weighted by % Allocation / 100"
+    },
+
+    "Bench_HC": {
+      "Project Type": "BENCH",
+      "Task Type": "NE",
+      "Exclude Grade": ["3PS", "INT"]
+    },
+
+    "Contract_HC": {
+      "Include Grade": ["3PS", "3PT", "FTE", "GAP", "INT"]
+    }
+  }
+}

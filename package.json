@@ -1,0 +1,12 @@
+{
+  "name": "itcic",
+  "version": "1.0.0",
+  "description": "Workforce Analytics Agent PowerPoint export and dashboard integration.",
+  "scripts": {
+    "start": "streamlit run waa_app.py",
+    "pptx": "node generate_pptx.js"
+  },
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  }
+}
